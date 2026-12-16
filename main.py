@@ -74,3 +74,5 @@ def on_batch(state, batch):
 
 if __name__ == "__main__":
     makefun_bars.run(on_batch)
+
+# Revision 2026-12-16: reviewed momentum/EMA gate, reserve and stop rules; logic unchanged.
